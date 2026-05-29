@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/CarrerPrediction/static/css/main.66ff1660.css",
+    "main.js": "/CarrerPrediction/static/js/main.58f2443b.js",
+    "static/js/453.a90ed053.chunk.js": "/CarrerPrediction/static/js/453.a90ed053.chunk.js",
+    "index.html": "/CarrerPrediction/index.html",
+    "main.66ff1660.css.map": "/CarrerPrediction/static/css/main.66ff1660.css.map",
+    "main.58f2443b.js.map": "/CarrerPrediction/static/js/main.58f2443b.js.map",
+    "453.a90ed053.chunk.js.map": "/CarrerPrediction/static/js/453.a90ed053.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.66ff1660.css",
+    "static/js/main.58f2443b.js"
+  ]
+}
