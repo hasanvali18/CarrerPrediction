@@ -1,0 +1,159 @@
+.main-header{
+
+  width:100%;
+
+  display:flex;
+
+  justify-content:space-between;
+
+  align-items:center;
+
+  padding:20px 40px;
+
+  background:#0f172a;
+
+  border-bottom:1px solid rgba(255,255,255,0.08);
+
+}
+
+/* LEFT */
+
+.header-left{
+
+  display:flex;
+
+  align-items:center;
+
+  gap:15px;
+
+}
+
+.logo-box{
+
+  width:60px;
+
+  height:60px;
+
+  border-radius:18px;
+
+  background:linear-gradient(
+    135deg,
+    #06b6d4,
+    #3b82f6
+  );
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  font-size:28px;
+
+}
+
+.logo-title{
+
+  color:white;
+
+  font-size:28px;
+
+}
+
+.logo-subtitle{
+
+  color:#94a3b8;
+
+  font-size:14px;
+
+  margin-top:4px;
+
+}
+
+/* RIGHT */
+
+.header-right{
+
+  display:flex;
+
+  align-items:center;
+
+  gap:20px;
+
+}
+
+.user-box{
+
+  display:flex;
+
+  align-items:center;
+
+  gap:12px;
+
+}
+
+.avatar{
+
+  width:45px;
+
+  height:45px;
+
+  border-radius:50%;
+
+  background:#06b6d4;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  color:white;
+
+  font-weight:bold;
+
+  font-size:18px;
+
+}
+
+.username{
+
+  color:white;
+
+  font-size:16px;
+
+}
+
+/* BUTTON */
+
+.logout-btn{
+
+  padding:12px 20px;
+
+  border:none;
+
+  border-radius:12px;
+
+  background:#ef4444;
+
+  color:white;
+
+  font-weight:bold;
+
+  cursor:pointer;
+
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+  .main-header{
+
+    flex-direction:column;
+
+    gap:20px;
+
+  }
+
+}

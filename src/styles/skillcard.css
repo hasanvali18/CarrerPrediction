@@ -1,0 +1,418 @@
+/* =========================
+   SKILL CARD
+========================= */
+
+.skill-card{
+
+  width:100%;
+
+  background:
+  linear-gradient(
+    145deg,
+    rgba(15,23,42,0.96),
+    rgba(30,41,59,0.92)
+  );
+
+  border:1px solid rgba(255,255,255,0.08);
+
+  border-radius:28px;
+
+  padding:28px;
+
+  margin-bottom:24px;
+
+  position:relative;
+
+  overflow:hidden;
+
+  transition:0.4s ease;
+
+  backdrop-filter:blur(12px);
+
+}
+
+/* GLOW EFFECT */
+
+.skill-card::before{
+
+  content:"";
+
+  position:absolute;
+
+  width:250px;
+
+  height:250px;
+
+  background:
+  rgba(6,182,212,0.08);
+
+  border-radius:50%;
+
+  top:-120px;
+
+  right:-120px;
+
+  transition:0.5s;
+
+}
+
+.skill-card:hover::before{
+
+  transform:scale(1.4);
+
+}
+
+/* HOVER */
+
+.skill-card:hover{
+
+  transform:
+  translateY(-6px);
+
+  border-color:
+  rgba(6,182,212,0.3);
+
+  box-shadow:
+  0 20px 40px rgba(6,182,212,0.12);
+
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.skill-header{
+
+  display:flex;
+
+  justify-content:space-between;
+
+  align-items:flex-start;
+
+  margin-bottom:24px;
+
+  position:relative;
+
+  z-index:2;
+
+}
+
+/* TITLE */
+
+.skill-title{
+
+  color:white;
+
+  font-size:26px;
+
+  font-weight:700;
+
+  margin-bottom:10px;
+
+}
+
+/* DESCRIPTION */
+
+.skill-description{
+
+  color:#94a3b8;
+
+  font-size:15px;
+
+  line-height:1.6;
+
+}
+
+/* STATUS */
+
+.skill-status{
+
+  padding:8px 14px;
+
+  border-radius:50px;
+
+  background:
+  rgba(34,197,94,0.15);
+
+  border:
+  1px solid rgba(34,197,94,0.25);
+
+  color:#4ade80;
+
+  font-size:13px;
+
+  font-weight:600;
+
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.skill-buttons{
+
+  display:flex;
+
+  flex-wrap:wrap;
+
+  gap:14px;
+
+  position:relative;
+
+  z-index:2;
+
+}
+
+/* BUTTON */
+
+.skill-btn{
+
+  position:relative;
+
+  padding:15px 24px;
+
+  border:none;
+
+  border-radius:16px;
+
+  background:#1e293b;
+
+  color:#cbd5e1;
+
+  font-size:15px;
+
+  font-weight:600;
+
+  cursor:pointer;
+
+  overflow:hidden;
+
+  transition:0.35s ease;
+
+  display:flex;
+
+  align-items:center;
+
+  gap:10px;
+
+}
+
+/* SHINE */
+
+.btn-glow{
+
+  position:absolute;
+
+  top:0;
+
+  left:-100%;
+
+  width:100%;
+
+  height:100%;
+
+  background:
+  linear-gradient(
+    90deg,
+    transparent,
+    rgba(255,255,255,0.12),
+    transparent
+  );
+
+  transition:0.5s;
+
+}
+
+.skill-btn:hover .btn-glow{
+
+  left:100%;
+
+}
+
+/* HOVER */
+
+.skill-btn:hover{
+
+  transform:
+  translateY(-3px);
+
+  background:#334155;
+
+  color:white;
+
+}
+
+/* ACTIVE */
+
+.skill-btn.active{
+
+  background:
+  linear-gradient(
+    135deg,
+    #06b6d4,
+    #3b82f6
+  );
+
+  color:white;
+
+  transform:scale(1.05);
+
+  box-shadow:
+  0 12px 28px rgba(59,130,246,0.35);
+
+}
+
+/* BUTTON TEXT */
+
+.btn-text{
+
+  position:relative;
+
+  z-index:2;
+
+}
+
+/* CHECK ICON */
+
+.check-icon{
+
+  width:22px;
+
+  height:22px;
+
+  border-radius:50%;
+
+  background:white;
+
+  color:#3b82f6;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  font-size:12px;
+
+  font-weight:bold;
+
+  position:relative;
+
+  z-index:2;
+
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.skill-footer{
+
+  margin-top:26px;
+
+  position:relative;
+
+  z-index:2;
+
+}
+
+/* PROGRESS BAR */
+
+.skill-progress{
+
+  width:100%;
+
+  height:10px;
+
+  border-radius:20px;
+
+  background:#0f172a;
+
+  overflow:hidden;
+
+  margin-bottom:12px;
+
+}
+
+/* PROGRESS FILL */
+
+.progress-fill{
+
+  height:100%;
+
+  border-radius:20px;
+
+  background:
+  linear-gradient(
+    90deg,
+    #06b6d4,
+    #3b82f6
+  );
+
+  transition:0.5s ease;
+
+}
+
+/* LEVEL */
+
+.skill-level{
+
+  color:#94a3b8;
+
+  font-size:14px;
+
+  font-weight:500;
+
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+  .skill-card{
+
+    padding:22px;
+
+  }
+
+  .skill-header{
+
+    flex-direction:column;
+
+    gap:14px;
+
+  }
+
+  .skill-title{
+
+    font-size:22px;
+
+  }
+
+  .skill-buttons{
+
+    gap:10px;
+
+  }
+
+  .skill-btn{
+
+    flex:1;
+
+    justify-content:center;
+
+  }
+
+}
+
+@media(max-width:500px){
+
+  .skill-btn{
+
+    width:100%;
+
+  }
+
+}
